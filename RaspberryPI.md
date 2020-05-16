@@ -10,7 +10,21 @@ sudo systemctl disable alsa-state.service
 echo "dtoverlay=pwm" >> /boot/config.txt
 ls /sys/class/pwm
 ls /sys/class/pwm/pwmchip0
+
 cat /sys/class/pwm/pwmchip0/npwm
 ```
 
 ### Enable I2C (for LCD)
+
+```
+sudo apt-get install -y python-smbus
+sudo apt-get install -y i2c-tools
+sudo raspi-config
+```
+Interfacing Options > Advanced > I2C > Enable
+
+and reboot
+
+```
+sudo i2cdetect -y 1
+```
