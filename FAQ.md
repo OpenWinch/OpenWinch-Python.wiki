@@ -5,7 +5,7 @@
 - [Not use RaspberryPI board, how to change board ?](#not-use-raspberrypi-board-how-to-change-board)
 
 ## My winch is very slow ?
-check constant :
+check `openwinch/constantes.py` file constant :
 ```
 LOOP_DELAY = 0.01  # Delay in second of main loop.
 WINCH_DIAM = 0.2   # Diameter in meter.
