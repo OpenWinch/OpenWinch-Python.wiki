@@ -12,6 +12,8 @@ WINCH_DIAM = 0.2   # Diameter in meter.
 ```
 
 ## How to change the mode of Way ?
-Change OW_MODE environment variable to specific mode : `Mode.OneWay` or `Mode.TwoWay`
+Change `OW_MODE` environment variable to specific mode : `Mode.OneWay` or `Mode.TwoWay`
 
 ## Not use RaspberryPI board, how to change board ?
+Change `OW_BOARD` environment variable to specific board :
+- RaspberryPI : `openwinch.hardwarePi.RaspberryPi` (you can remap GPIO in `hardware_config.py` file)
