@@ -12,3 +12,4 @@ It can be process in many mode :
 - [[TwoWay |TwoWay mode]]
 - InfinityWay (not implemented)
 
+More question on [[Frequency Ask Question|FAQ]]
