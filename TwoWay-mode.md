@@ -1,5 +1,3 @@
-# TwoWay mode (aka pull/push)
-
 ![TwoWay mode](https://github.com/OpenWinch/OpenWinch-Python/raw/master/docs/images/TwoWay.png)
 
 ## Manual
