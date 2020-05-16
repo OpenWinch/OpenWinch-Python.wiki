@@ -10,6 +10,6 @@ It can be use on many hardware, with any main-board :
 It can be process in many mode :
 - [[OneWay |OneWay mode]]
 - [[TwoWay |TwoWay mode]]
-- InfinityWay (not implemented)
+- [[Infinity |Infinity mode]] (not tested)
 
 More question on [[Frequency Ask Question|FAQ]]
