@@ -1,5 +1,3 @@
-# OneWay mode (aka only pull)
-
 This mode is the more simple...
 
 ![OneWay mode](https://github.com/OpenWinch/OpenWinch-Python/raw/master/docs/images/OneWay.png)
