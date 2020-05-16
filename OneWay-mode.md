@@ -28,3 +28,5 @@ This mode is the more simple...
   - Panel : _actually not possible !_
   - Remote (web) : click on start! and enjoy !
 
+8. OpenWinch automatically stop to security distance
+(can be configured)
