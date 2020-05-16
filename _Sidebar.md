@@ -6,7 +6,7 @@ Modes :
 
 Boards :
 * [[RaspberryPI]]
-* [[Esp32]]
+* [[ESP32]]
 * [[TI-CC32xx]]
 
 [[FAQ]]
