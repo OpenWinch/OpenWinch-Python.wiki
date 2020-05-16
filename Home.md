@@ -7,8 +7,8 @@ It can be use on many hardware, with any main-board :
 - ODroid
 - _any compatible linux board..._
 
-It can be process in many way :
-- [[OneWay]]
-- [[TwoWay]]
+It can be process in many mode :
+- [[OneWay |OneWay mode]]
+- [[TwoWay |TwoWay mode]]
 - InfinityWay (not implemented)
 
