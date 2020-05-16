@@ -1,5 +1,3 @@
-# RaspberryPI
-
 _tested on RaspberryPI 1B. based on Rasbian Lite_
 ![Pi-electrical](https://github.com/OpenWinch/OpenWinch-Python/raw/master/docs/images/pi-electrical.png)
 
