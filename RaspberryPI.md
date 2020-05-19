@@ -19,7 +19,7 @@ cat /sys/class/pwm/pwmchip0/npwm
 ```
 sudo apt-get install -y python-smbus
 sudo apt-get install -y i2c-tools
-sudo raspi-config
+echo "dtparam=i2c_arm=on,i2c_arm_baudrate=400000" >> /boot/config.txt
 ```
 Interfacing Options > Advanced > I2C > Enable
 
